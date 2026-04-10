@@ -1,6 +1,3 @@
-# content for README.txt
-
-"""
 # Handwritten Digit Recognition System
 # Built with TensorFlow, Flask, and OpenCV
 
@@ -46,4 +43,3 @@ to predict the digit in real-time.
 3. Access the Web App:
    Open http://127.0.0.1:5000 in your browser.
 ---
-"""
